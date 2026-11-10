@@ -1,10 +1,13 @@
 # Cafe Sales Analysis
 
 ## Цель
-[3 вопроса]
+1. Какие товары приносят основную выручку? Совпадает ли топ по выручке с топом по количеству проданных единиц?
+2. Как меняется выручка по месяцам? Есть ли тренд, повторяющийся паттерн по дням недели?
+3. Отличается ли средний чек для In-store и Takeaway? Отличается ли структура покупок (товары) между ними?
 
 ## Данные
 Источник: Kaggle (Dirty Cafe Sales)
+Размер: ~10 000 транзакций, 8 столбцов
 
 ## Методология
 
@@ -17,8 +20,8 @@
 ## Ограничения
 
 ## Стек
-Python 3.13, pandas, SQLAlchemy, PostreSQL, matplotlib, seaborn
+Python 3.13, pandas, SQLAlchemy, PostgreSQL, matplotlib, seaborn
 
 ## Как запустить
-pip install -r requirments.txt
+pip install -r requirements.txt
 python etl.py
