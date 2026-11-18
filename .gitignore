@@ -5,6 +5,9 @@
 logs/
 *.log
 
+# Данные — сырые (не коммитим, 550 КБ, легко скачать с Kaggle)
+data/raw/
+
 # python-мусор
 __pycache__/
 *.pyc
@@ -15,5 +18,7 @@ __pycache__/
 venv/
 
 # данные, которые не должны быть в git
-*.csv
 *.xlsx
+
+# Jupyter-чекпоинты (не нужны в git)
+.ipynb_checkpoints/
