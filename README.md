@@ -35,6 +35,7 @@
 ### Найденные проблемы
 
 | Столбец | Пропуски (абс.) | Пропуски (%) | Мусорные значения (UNKNOWN, %) | Мусорные значения (ERROR, %) |
+|--|--|--|--|--|
 | Item | 333 | 3.33% | 3.44% | 2.92% |
 | Quantity | 138 | 1.38% | 1.71% | 1.70% |
 | Price Per Unit | 179 | 1.79% | 1.64% | 1.90% |
@@ -66,7 +67,9 @@
 Данные за полный 2023 год, есть все дни за год.
 
 ### План очистки
+
 | Столбец | Проблема | Решение | Почему |
+|--|--|--|--|
 | 'Item' | NaN (333), UNKNOWN (344), ERROR (292) = ~9.7% | Удалить | Нельзя восстановить, что за товар. Пропусков небольшое количество |
 | 'Quantity' | NaN (138), UNKNOWN (171), ERROR (170) = ~4.8% | to_numeric(errors='coerce') -> NaN | Числа сохраняются, нечисловые - NaN. Если удалить, потеряются остальные данные в других столбцах |
 | 'Price Per Unit' | NaN (179), UNKNOWN (164), ERROR (190) = ~5.3% | to_numeric(errors='coerce') | Числа сохраняются, нечисловые - NaN. Если удалить, потеряются остальные данные в других столбцах |
@@ -88,6 +91,7 @@
 
 ## Очистка
 ### Воронка
+
 | Шаг | Строк | Потеряно | % от старта |
 |---|---|---|---|
 | Старт | 10 000 | -| 100% |
@@ -190,10 +194,9 @@ Python 3.13, pandas, SQLAlchemy, PostgreSQL, Jupyter Notebook, matplotlib, seabo
 ### Шаги
 1. Клонировать репозиторий:
    ```bash
-   git clone https://github.com/yourusername/cafe_sales_analysis.git
+   git clone https://github.com/murasakibara2014/cafe_sales_analysis.git
    cd cafe_sales_analysis
    ```
-> Не забудьте заменить `yourusername` на ваш GitHub-логин перед публикацией.
 
 2. Создать виртуальное окружение и установить зависимости:
     ```bash
@@ -238,6 +241,8 @@ Python 3.13, pandas, SQLAlchemy, PostgreSQL, Jupyter Notebook, matplotlib, seabo
 
 
 ## Структура проекта
+
+```text
 cafe_sales_analysis/
 ├── data/
 │ ├── raw/
@@ -261,8 +266,9 @@ cafe_sales_analysis/
 ├── .env.example
 ├── etl.py            # скрипт очистки (альтернатива 02_clean.ipynb)
 └── README.md
+```
 
 ## Контакты
 Telegram - @elpnmrv
 Gmail - elpnmrv@gmail.com
-GitHub - https://github.com/murasakibara_ats
+GitHub - https://github.com/murasakibara2014
